@@ -1,0 +1,10 @@
+langchain==0.3.14
+langchain-groq==0.2.3
+langchain-community==0.3.14
+langchain-huggingface==0.1.2
+sentence-transformers==3.3.1
+faiss-cpu==1.9.0.post1
+tavily-python==0.5.0
+pandas==2.2.3
+python-dotenv==1.0.1
+streamlit==1.30.0
